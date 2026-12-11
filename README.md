@@ -2,8 +2,6 @@
 
 A handheld distance meter built with an ESP32. A VL53L0X time-of-flight sensor measures the distance, a 1.3" OLED shows it, and a red 650 nm laser dot shows where the sensor is pointing. Built as a first-year B.Tech Engineering Physics project.
 
-![OLED showing the 1D LIDAR screen](images/oled_working.jpg)
-
 ## How it works
 
 The sensor sends out a short pulse of infrared light and times how long the reflection takes to return. Light travels to the target and back, so the distance is
@@ -51,7 +49,6 @@ Notes:
 - The buttons need no resistor. The code uses the ESP32's internal pull-ups.
 - Wire each button between its GPIO pin and GND, on opposite sides of the button.
 
-![Breadboard wiring](images/breadboard_wiring.jpg)
 
 ## Build and upload
 
@@ -85,11 +82,11 @@ Never point the laser at anyone's eyes. Keep lithium cells away from short circu
 
 ## Documents
 
-- [Project report (PDF)](docs/1D_LiDAR_Project_Report.pdf)
-- [Project report (Word)](docs/1D_LiDAR_Project_Report.docx)
+- [Project report (PDF)](docs/Project_report.docx)
+- [Project report (Word)](docs/1D_LiDAR_Project_Report.pdf)
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-Author: [Your name]
+Author: [Aryynn Chaurasia]
