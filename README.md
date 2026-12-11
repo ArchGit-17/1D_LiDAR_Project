@@ -10,7 +10,7 @@ The sensor sends out a short pulse of infrared light and times how long the refl
 d = c * t / 2
 ```
 
-For a target 1 m away the round trip takes only about 6.7 ns, so the sensor chip does the timing itself and sends the finished distance to the ESP32 over I2C. The physics behind it (energy bands, the p-n junction, LED and photodiode, laser action, diffraction) is explained in the [project report](docs/1D_LiDAR_Project_Report.pdf).
+For a target 1 m away the round trip takes only about 6.7 ns, so the sensor chip does the timing itself and sends the finished distance to the ESP32 over I2C. The physics behind it (energy bands, the p-n junction, LED and photodiode, laser action, diffraction) is explained in the [project report](1D_LiDAR_Project_Report.pdf).
 
 ## Features
 
@@ -82,8 +82,8 @@ Never point the laser at anyone's eyes. Keep lithium cells away from short circu
 
 ## Documents
 
-- [Project report (PDF)](Project_report.docx)
-- [Project report (Word)](1D_LiDAR_Project_Report.pdf)
+- [Project report (PDF)](1D_LiDAR_Project_Report.pdf)
+- [Project report (Word)](Project_report.docx)
 
 ## License
 
