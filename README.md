@@ -1,6 +1,6 @@
 # 1D LiDAR: A Laser Distance Meter
 
-A handheld distance meter built with an ESP32. A VL53L0X time-of-flight sensor measures the distance, a 1.3" OLED shows it, and a red 650 nm laser dot shows where the sensor is pointing. Built as a first-year B.Tech Engineering Physics project.
+A handheld distance meter built with an ESP32. A VL53L0X time-of-flight sensor measures the distance, a 1.3" OLED shows it, and a red 650 nm laser dot shows where the sensor is pointing. Built as a first-year B.Tech Engineering Physics project.[Look](image1.png) 
 
 ## How it works
 
