@@ -82,8 +82,8 @@ Never point the laser at anyone's eyes. Keep lithium cells away from short circu
 
 ## Documents
 
-- [Project report (PDF)](docs/Project_report.docx)
-- [Project report (Word)](docs/1D_LiDAR_Project_Report.pdf)
+- [Project report (PDF)](Project_report.docx)
+- [Project report (Word)](1D_LiDAR_Project_Report.pdf)
 
 ## License
 
