@@ -32,6 +32,8 @@ For a target 1 m away the round trip takes only about 6.7 ns, so the sensor chip
 | 2 push buttons | one is optional |
 | Breadboard and jumper wires | |
 
+[labelled parts](image5.png) 
+
 ## Wiring
 
 | ESP32 pin | Connects to |
